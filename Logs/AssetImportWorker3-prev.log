@@ -1,0 +1,1718 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roger" at "2026-12-09T11:55:29.736351Z"
+Built from '6000.3/staging' branch; Version is '6000.3.20f1 (c9ba695d4f07) revision 13220457'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) Core' Language: 'es' Physical Memory: 31876 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-09T11:55:29Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.3.20f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker3
+-projectPath
+D:/Personal Folder/Enti/Art/P2/Practica2-Enti
+-logFile
+Logs/AssetImportWorker3.log
+-srvPort
+43843
+-parentPid
+36272
+-analyticsCloudUserId
+5237172
+-analyticsCloudProjectId
+08e192dd-0817-4ec7-af98-1742f5db5319
+-analyticsLocalProjectId
+1e49b1c7168e0854e97a6df834b9c35c
+-licensingIpc
+LicenseClient-roger
+-job-worker-count
+11
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: D:/Personal Folder/Enti/Art/P2/Practica2-Enti
+D:/Personal Folder/Enti/Art/P2/Practica2-Enti
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+Player connection [56340]  Target information:
+
+Player connection [56340]  * "[IP] 192.168.1.56 [Port] 0 [Flags] 2 [Guid] 1303068345 [EditorId] 1303068345 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GRA1ME9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [56340]  * "[IP] 169.254.96.101 [Port] 0 [Flags] 2 [Guid] 1303068345 [EditorId] 1303068345 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GRA1ME9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [56340]  * "[IP] 100.70.128.41 [Port] 0 [Flags] 2 [Guid] 1303068345 [EditorId] 1303068345 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-GRA1ME9) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [56340] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [56340] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 11
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 2.67 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.3.20f1 (c9ba695d4f07)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Personal Folder/Enti/Art/P2/Practica2-Enti/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 5070 (ID=0x2f04)
+    Vendor:          NVIDIA
+    VRAM:            11943 MB
+    App VRAM Budget: 11175 MB
+    Driver:          32.0.16.1088
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56244
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-roger"
+[Licensing::IpcConnector] LicenseClient-roger channel disconnected successfully.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roger-6000.3.20" at "2026-12-09T11:55:31.0859558Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 14732, path: "C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              cb7c6745bdae495f9c809c0cd9ff2dae
+  Correlation Id:          bfd0b4f434893a398d1f6fd2db0bbb6e
+  External correlation Id: 8671710755757895760
+  Machine Id:              hhitNhisq9fft/tI2J8tDlv+Pdk=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-roger-6000.3.20" (connect: 0.01s, validation: 0.00s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roger-6000.3.20-notifications" at "2026-12-09T11:55:31.0943841Z"
+[Licensing::Module] Licensing Background thread has ended after 1.36s
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 5237172-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.20f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.005088 seconds.
+- Loaded All Assemblies, in  0.377 seconds
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.324 seconds
+Domain Reload Profiling: 696ms
+	BeginReloadAssembly (120ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (54ms)
+	LoadAllAssembliesAndSetupDomain (152ms)
+		LoadAssemblies (116ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (149ms)
+			TypeCache.Refresh (147ms)
+				TypeCache.ScanAssembly (136ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (324ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (295ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (49ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (68ms)
+			ProcessInitializeOnLoadAttributes (104ms)
+			ProcessInitializeOnLoadMethodAttributes (71ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlement details
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.716 seconds
+Refreshing native plugins compatible for Editor in 1.06 ms, found 4 plugins.
+Native extension for Android target not found
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 1.22 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.688 seconds
+Domain Reload Profiling: 1399ms
+	BeginReloadAssembly (166ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (31ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (466ms)
+		LoadAssemblies (348ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (210ms)
+			TypeCache.Refresh (148ms)
+				TypeCache.ScanAssembly (135ms)
+			BuildScriptInfoCaches (51ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (688ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (529ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (144ms)
+			ProcessInitializeOnLoadAttributes (314ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 1.24 ms, found 4 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Curl error 3: URL rejected: Malformed input to a URL function
+Unloading 6440 unused Assets / (5.1 MB). Loaded Objects now: 7282.
+Memory consumption went from 217.2 MB to 212.1 MB.
+Total: 10.551900 ms (FindLiveObjects: 0.883300 ms CreateObjectMapping: 0.688600 ms MarkObjects: 5.065400 ms  DeleteObjects: 3.912900 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 379517.790040 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_wood_log_02.prefab
+  artifactKey: Guid(e7b2ff6ac9bc01743930860b4474e190) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_wood_log_02.prefab using Guid(e7b2ff6ac9bc01743930860b4474e190) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9ea845219c8fe7d4b5936c63a4ffcdf8') in 0.0972754 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Prefabs/prefab_beech_tree_00_B.prefab
+  artifactKey: Guid(3e2e4a1eddcaef048859e7f4f222377a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Prefabs/prefab_beech_tree_00_B.prefab using Guid(3e2e4a1eddcaef048859e7f4f222377a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6e153a63953e9b21f3c8b363894b7e42') in 0.0226731 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves/prefab_beech_forest_stones_01_9_Leaves.prefab
+  artifactKey: Guid(e593c39187daae844b21a9709e93157e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves/prefab_beech_forest_stones_01_9_Leaves.prefab using Guid(e593c39187daae844b21a9709e93157e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ea12b66cc9a71b6ca912070eeac9baea') in 0.028854 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_grass_beech_forest_01.mat
+  artifactKey: Guid(f1a6882fcb5982349b45178d05b768d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_grass_beech_forest_01.mat using Guid(f1a6882fcb5982349b45178d05b768d5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '03bab6ce4880133d3a9d5860a8b52804') in 0.0708258 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_Beech_ground_roots_01_MaskMap.tga
+  artifactKey: Guid(1d0bbd5e0f499b3438404e9812a1656f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_Beech_ground_roots_01_MaskMap.tga using Guid(1d0bbd5e0f499b3438404e9812a1656f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3db9ce5c03068ed516d0835ea4fdaa1a') in 0.0836666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Object Shaders/Standard_Specular_Snow.shader
+  artifactKey: Guid(a59beb355ba89a547a9e5fcfca40b1af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Object Shaders/Standard_Specular_Snow.shader using Guid(a59beb355ba89a547a9e5fcfca40b1af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '836f042b7f350a5711b37ab86ce8bdc9') in 0.0161006 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Materials/M_Beech_dead_logs_01_Moss.mat
+  artifactKey: Guid(f584ffc4a00904e4fbfdc3c8f8379aeb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Materials/M_Beech_dead_logs_01_Moss.mat using Guid(f584ffc4a00904e4fbfdc3c8f8379aeb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3d33e8ee00747408d36bb989a9f0463c') in 0.0807769 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_fern_beech_forest_01_T.tga
+  artifactKey: Guid(78417a8a61d7e334da977c39b827e969) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_fern_beech_forest_01_T.tga using Guid(78417a8a61d7e334da977c39b827e969) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9fad5d69fcf25a3684632f1fa84ba306') in 0.0175079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_10.fbx
+  artifactKey: Guid(6f831031093f2fb42bb43598bd99dd4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_10.fbx using Guid(6f831031093f2fb42bb43598bd99dd4c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd8b982028424531ca99f0c5cf12980b0') in 0.0586211 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_2.fbx
+  artifactKey: Guid(55b6e49353c3d6a448dbaaa14e65a89a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_2.fbx using Guid(55b6e49353c3d6a448dbaaa14e65a89a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ad2d0ef62666df199f79de39fe562e47') in 0.0160409 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_plant_beech_forest_03_T.tga
+  artifactKey: Guid(05c34e2354c99974caf41e28cc55b96e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_plant_beech_forest_03_T.tga using Guid(05c34e2354c99974caf41e28cc55b96e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a79ceac83e3c2f62b8583823be3a98e3') in 0.0177537 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_grass_beech_forest_01_MT_AO_SM.tga
+  artifactKey: Guid(67d012a6752cb2b47a6b5b2f97f36dc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_grass_beech_forest_01_MT_AO_SM.tga using Guid(67d012a6752cb2b47a6b5b2f97f36dc6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bed489451383a89e1a6a268e83ae88db') in 0.0188522 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_01_sf_LOD2.asset
+  artifactKey: Guid(e87dcc2f4a591fe47aee14397aef906f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_01_sf_LOD2.asset using Guid(e87dcc2f4a591fe47aee14397aef906f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aa2a1058566cc088f147fcefee4f83e8') in 0.0115581 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/Lightmap-2_comp_dir.png
+  artifactKey: Guid(969ed51ca40764f4cbca22bfe68be36b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/Lightmap-2_comp_dir.png using Guid(969ed51ca40764f4cbca22bfe68be36b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd476800b34f1a874ea171d15e6d962f0') in 0.0317907 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Prefabs/prefab_Beech_mushroom_02C.prefab
+  artifactKey: Guid(2eedb86c08702954ca3c0aa878e729bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Prefabs/prefab_Beech_mushroom_02C.prefab using Guid(2eedb86c08702954ca3c0aa878e729bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e48d64dbb7bebe7861edd05fe8f09380') in 0.0409195 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000063 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_sand_01_AO.tga
+  artifactKey: Guid(9cbc282cb794f754ba8b62c1e1a1e9a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_sand_01_AO.tga using Guid(9cbc282cb794f754ba8b62c1e1a1e9a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a8f934014df45fa0694620229ffbd304') in 0.0259401 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_10.prefab
+  artifactKey: Guid(77a0abd1dcb440c499161a39e9b16664) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_10.prefab using Guid(77a0abd1dcb440c499161a39e9b16664) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f2dc8703ac998ab9305d668af66b7e90') in 0.0303621 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/beech_forest_particle_leaf_01_4.fbx
+  artifactKey: Guid(59194c6d952a3854d9d917c424718131) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/beech_forest_particle_leaf_01_4.fbx using Guid(59194c6d952a3854d9d917c424718131) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9c1b02243aeeb25c0dd76c9c34963572') in 0.036521 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_sand_02_N.png
+  artifactKey: Guid(2cf7dfd275d60c644be34e00b366a2a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_sand_02_N.png using Guid(2cf7dfd275d60c644be34e00b366a2a1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '528539cf96bcad72198980a160bfe921') in 0.0319022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Materials/M_ground_beech_forest_Moss.mat
+  artifactKey: Guid(34ab170e60293c34b9832bc7afe9c550) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Materials/M_ground_beech_forest_Moss.mat using Guid(34ab170e60293c34b9832bc7afe9c550) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6d6198f0a0411c4c31e8de25ad5eec12') in 0.0388743 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_D_N.png
+  artifactKey: Guid(e29087607405791478897295dc648b50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_D_N.png using Guid(e29087607405791478897295dc648b50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'abe5d5278e4621f591b3e572f76f5b88') in 0.0227316 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_water_05_H.png
+  artifactKey: Guid(1ce13a71fe2afd746b7fe0fcfca08591) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_water_05_H.png using Guid(1ce13a71fe2afd746b7fe0fcfca08591) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '43b35d729905bf8e8d44094237ba6fc0') in 0.039798 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Foliage Shaders/Tree_Bark_Metalic.shader
+  artifactKey: Guid(88e05d1d051dbe14da3257013071561a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Foliage Shaders/Tree_Bark_Metalic.shader using Guid(88e05d1d051dbe14da3257013071561a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c6e3e7c76382197c3af99eb69c72eb6e') in 0.0097398 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set
+  artifactKey: Guid(9e92854df8cafd7419f088c5cb8b1b32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set using Guid(9e92854df8cafd7419f088c5cb8b1b32) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db47aa16a9f7aece87bdab696218a76b') in 0.0091797 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/Materials/M_forest_particle_01.mat
+  artifactKey: Guid(4348bd2568ac07947bd3012f281eaf7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/Materials/M_forest_particle_01.mat using Guid(4348bd2568ac07947bd3012f281eaf7f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '003f6e032921d47e262e2661f7362d35') in 0.0210385 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/Textures/T_beech_forest_particles_leaves_01_N.png
+  artifactKey: Guid(1d32c07003e1b884692c2172095625d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/Textures/T_beech_forest_particles_leaves_01_N.png using Guid(1d32c07003e1b884692c2172095625d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5b13858ef8556e4aa7c57f3fa4503611') in 0.0441725 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.033946 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_stump_01_1.prefab
+  artifactKey: Guid(c1921b87b865a68459a301799f6f5633) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_stump_01_1.prefab using Guid(c1921b87b865a68459a301799f6f5633) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3d8fb8e0f953b34c220ef0677e203112') in 0.0154846 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/bridge_01.FBX
+  artifactKey: Guid(8e612e83b81991f48a0145080674c4c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/bridge_01.FBX using Guid(8e612e83b81991f48a0145080674c4c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '03a8ff6d0d08a3a018020a467aa5c9a7') in 0.0184098 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Models/Lactarius_pergamenus_01.FBX
+  artifactKey: Guid(e84935f3563939443bb080a7b5719b3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Models/Lactarius_pergamenus_01.FBX using Guid(e84935f3563939443bb080a7b5719b3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a329b1f4d8aff82049d8db01c29b56ac') in 0.0232999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_stone_road_02.prefab
+  artifactKey: Guid(9b189c41ff66a8d4f857fc432be43d1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_stone_road_02.prefab using Guid(9b189c41ff66a8d4f857fc432be43d1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e48be7fee836438065655d97b33665e5') in 0.0163941 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models
+  artifactKey: Guid(92130e96c20d8f34893df067133f9ee6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models using Guid(92130e96c20d8f34893df067133f9ee6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5d50b361da3528109ef49d13859f7071') in 0.0061977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Materials/T_ground_beech_forest_road_single_01.mat
+  artifactKey: Guid(06abd541b5f27534182c4fd6eea4fb2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Materials/T_ground_beech_forest_road_single_01.mat using Guid(06abd541b5f27534182c4fd6eea4fb2f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dec51f6a58768f87e81930abd4762cd3') in 0.0546916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Materials/T_ground_beech_forest_road_single_03_mix.mat
+  artifactKey: Guid(e8f7396109f83564fae59a1bb954bef7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Materials/T_ground_beech_forest_road_single_03_mix.mat using Guid(e8f7396109f83564fae59a1bb954bef7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd8c6ea0f56b2d0e34e06267949a63514') in 0.0288536 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_03_cross.asset
+  artifactKey: Guid(bf9c61b49fc7c0a4daa9b756963ae1f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_03_cross.asset using Guid(bf9c61b49fc7c0a4daa9b756963ae1f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0265fb3944d53c4b9737a5c49d2f0b00') in 0.0301714 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Bushes/Prefabs/Prefab_Forest_black_cherry_01.prefab
+  artifactKey: Guid(4c4d1a6c5ad87cb4e8bf01d65c8d96e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Bushes/Prefabs/Prefab_Forest_black_cherry_01.prefab using Guid(4c4d1a6c5ad87cb4e8bf01d65c8d96e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dad241fd38492d89a3badf9de905466b') in 0.0255702 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Leaves Cover/prefab_dead_log_01_Leaves.prefab
+  artifactKey: Guid(28d60882d448ff645bb6b4ca04a9df0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Leaves Cover/prefab_dead_log_01_Leaves.prefab using Guid(28d60882d448ff645bb6b4ca04a9df0a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5218162ef51f3a767b175a60193f175c') in 0.0171205 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_beech_forest_stumps_01_blend.tga
+  artifactKey: Guid(29be80cdfe19cab4597344f106ef4507) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_beech_forest_stumps_01_blend.tga using Guid(29be80cdfe19cab4597344f106ef4507) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd64c87b3436f93dfaf10bcb605eaa68c') in 0.0155482 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_B_BC_A.png
+  artifactKey: Guid(fcaaf7233ab1ea749a945d2b4bf0ee53) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_B_BC_A.png using Guid(fcaaf7233ab1ea749a945d2b4bf0ee53) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '184cfe34f3696c5dd9a2a322def74a5a') in 0.0168483 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Models/Textures/T_beech_forest_details_01_N.png
+  artifactKey: Guid(0166341a389ff1f4a927c60b48635665) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Models/Textures/T_beech_forest_details_01_N.png using Guid(0166341a389ff1f4a927c60b48635665) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8e3d95b0ce17c18a16524adc27e83d1a') in 0.0430595 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/foliage_fern_01_2.fbx
+  artifactKey: Guid(1cdfae11bca99944295f991c48e52b65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/foliage_fern_01_2.fbx using Guid(1cdfae11bca99944295f991c48e52b65) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5b7881af8997a5f81321fe19190abfcc') in 0.0138214 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_00_A.FBX
+  artifactKey: Guid(dec5cddd7e32edf409f4410a4fc52b6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_00_A.FBX using Guid(dec5cddd7e32edf409f4410a4fc52b6f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd23e7097341e9fc10ad3dfaf5e5ae9c') in 0.0137161 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/grass_beech_forest_03_1.fbx
+  artifactKey: Guid(74256eacdc260024aad6db17290785e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/grass_beech_forest_03_1.fbx using Guid(74256eacdc260024aad6db17290785e8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3264fd3bee3e66c9ff53457f6959dbd7') in 0.0148864 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_A_BC_A.png
+  artifactKey: Guid(82b92dac52fbfb24a8d3fb66beddf87c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_A_BC_A.png using Guid(82b92dac52fbfb24a8d3fb66beddf87c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a79b2ad57e750529dce3ddf1151bd9f9') in 0.0247665 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.032038 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_dead_log_05_Moss.prefab
+  artifactKey: Guid(4eb8accb8fd71f94391fd90153a364a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_dead_log_05_Moss.prefab using Guid(4eb8accb8fd71f94391fd90153a364a3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cb56e7596299f078eac91c8658ccab2c') in 0.020629 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Bushes/Forest_black_cherry_01_sf.FBX
+  artifactKey: Guid(7f9ed1424433ddc41b1f156c2a26fe78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Bushes/Forest_black_cherry_01_sf.FBX using Guid(7f9ed1424433ddc41b1f156c2a26fe78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '51b19cd526ad3b52d938d54967901dd8') in 0.0137778 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_08.prefab
+  artifactKey: Guid(e092b9157cff8224091f0ff92dfc0bf3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_08.prefab using Guid(e092b9157cff8224091f0ff92dfc0bf3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dbad051f6ac6e83f92b15e04f5b2d727') in 0.0402379 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Prefabs/prefab_beech_tree_07.prefab
+  artifactKey: Guid(987094f792fe9f946b536b171a0114c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Prefabs/prefab_beech_tree_07.prefab using Guid(987094f792fe9f946b536b171a0114c1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '86ba25cba1a2b74eb6a947d20c09c811') in 0.0212884 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 26
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Prefabs
+  artifactKey: Guid(3bb4290eccffbdf4caf16bc7067512af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Prefabs using Guid(3bb4290eccffbdf4caf16bc7067512af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49c209917c20c2e1d11aec1eff5c9b89') in 0.0195118 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/rusty_board_05.FBX
+  artifactKey: Guid(ced60138c74b45247a0dfd412aaa03ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/rusty_board_05.FBX using Guid(ced60138c74b45247a0dfd412aaa03ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '61c69844d22dc61250127814fd84eb63') in 0.0133175 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_05_M.png
+  artifactKey: Guid(f8a78e1c03b3f8940a9d13187db1c015) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_05_M.png using Guid(f8a78e1c03b3f8940a9d13187db1c015) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '33a99d6e974720424c133e1a4ef95416') in 0.0172097 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Vegetation Studio Prefabs/VS_prefab_beech_tree_00_C.prefab
+  artifactKey: Guid(19e536a5cdd7bd5429c296e7eb669229) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Vegetation Studio Prefabs/VS_prefab_beech_tree_00_C.prefab using Guid(19e536a5cdd7bd5429c296e7eb669229) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6b1fa3a5b644d220aef1e7186a777b1a') in 0.025651 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_plant_02_2.prefab
+  artifactKey: Guid(98e20c8cb16565e4ab5607ea59963771) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_plant_02_2.prefab using Guid(98e20c8cb16565e4ab5607ea59963771) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7d17466377b5918ca02b2d8c69872460') in 0.0238328 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves/prefab_beech_forest_stones_01_8_Leaves.prefab
+  artifactKey: Guid(6e2f2295e776fcc45879fa27889dfbef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves/prefab_beech_forest_stones_01_8_Leaves.prefab using Guid(6e2f2295e776fcc45879fa27889dfbef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2949b1b0ff52d41fdec3654e5a3e1438') in 0.0189009 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_01_N.png
+  artifactKey: Guid(51f275e9ec1c6644b9e93c3b844c73cc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_01_N.png using Guid(51f275e9ec1c6644b9e93c3b844c73cc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '96569f12e3347f02650e2e550d154e98') in 0.0173162 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/sandy_slope _01.FBX
+  artifactKey: Guid(14fda91607213244185d1b9825a22573) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/sandy_slope _01.FBX using Guid(14fda91607213244185d1b9825a22573) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '962e76fde6d90f91c1dea3e942c7ae6e') in 0.0157892 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/board_03.FBX
+  artifactKey: Guid(034719abd462dde4db85d256100234c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/board_03.FBX using Guid(034719abd462dde4db85d256100234c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7e14a2470aeafcf3bb191228aa761826') in 0.0182357 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_stone_road_05.prefab
+  artifactKey: Guid(990143c3e3bd40c47b42fdca59c24c09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_stone_road_05.prefab using Guid(990143c3e3bd40c47b42fdca59c24c09) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '663c76f897faa3875e2a3903e3201c7a') in 0.0144916 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Sand Cover/prefab_sandy_slope _01_Sand.prefab
+  artifactKey: Guid(c04d9f6e2a54f9048858fb2c15d92247) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Sand Cover/prefab_sandy_slope _01_Sand.prefab using Guid(c04d9f6e2a54f9048858fb2c15d92247) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6d38aec30e1458c8e96401d5cf5f3729') in 0.0184842 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_03_M.png
+  artifactKey: Guid(cf2b2b1461409964fbb01f9214b07c1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_03_M.png using Guid(cf2b2b1461409964fbb01f9214b07c1f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ba48dabe2bce2aae373fb713d9328dc5') in 0.0168144 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Foliage Shaders/NMWind.cginc
+  artifactKey: Guid(07e3b97e5e97f1c44b4c26960d9fb0a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Foliage Shaders/NMWind.cginc using Guid(07e3b97e5e97f1c44b4c26960d9fb0a8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2ae18a6e3c006952b3892f4355e81bac') in 0.0102106 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Models/Textures/T_beech_forest_moss_01_AO.tga
+  artifactKey: Guid(faa6e93d827dd914994196fb933abf5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Models/Textures/T_beech_forest_moss_01_AO.tga using Guid(faa6e93d827dd914994196fb933abf5c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f80d960ba8bfb57f8295e0115eb6622') in 0.0202305 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/grass_beech_forest_02_3.fbx
+  artifactKey: Guid(f0d216df985a5f64fbf3741a9743ed3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/grass_beech_forest_02_3.fbx using Guid(f0d216df985a5f64fbf3741a9743ed3b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6d39496ed66c93f3e6676b7aace4d3c2') in 0.0128089 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Textures/T_ground_beech_forest_road_single_02_BC_M.tga
+  artifactKey: Guid(fc87e047649887a4a85a8ffd2133d5cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Textures/T_ground_beech_forest_road_single_02_BC_M.tga using Guid(fc87e047649887a4a85a8ffd2133d5cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '05393511f136f1de9a6bcd7b991918c7') in 0.012885 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/beech_forest_branch_01_2.fbx
+  artifactKey: Guid(b29836f792eca8e4eb46d9b8b5c3e79a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/beech_forest_branch_01_2.fbx using Guid(b29836f792eca8e4eb46d9b8b5c3e79a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '953949f62e19d31793d1f84be55878c8') in 0.0273824 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_stump_01_3.prefab
+  artifactKey: Guid(756e0483cbe8c5b448e3ff3b04cb0a68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_stump_01_3.prefab using Guid(756e0483cbe8c5b448e3ff3b04cb0a68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '275dd00a337a67bbbc4355003b318067') in 0.0164704 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Materials/M_beech_forest_stumps_01_Blend_Moss.mat
+  artifactKey: Guid(f7e87acac4299c6408f06d103215e1a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Materials/M_beech_forest_stumps_01_Blend_Moss.mat using Guid(f7e87acac4299c6408f06d103215e1a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5db96180473ab36b0723e88ec6e65c52') in 0.0643441 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Prefabs/prefab_detail_leaves_01.prefab
+  artifactKey: Guid(ea79ff60ef4fa9348a74a631a20ea791) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Prefabs/prefab_detail_leaves_01.prefab using Guid(ea79ff60ef4fa9348a74a631a20ea791) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3cf12f6eca0016ad511bf9388adb9953') in 0.0204692 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_01_cross_s.asset
+  artifactKey: Guid(56f13f268c8f8de47bb7ea597662bba4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_01_cross_s.asset using Guid(56f13f268c8f8de47bb7ea597662bba4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b877be5e56243796da92512eca0dc26') in 0.0090048 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene
+  artifactKey: Guid(f7bf1a568c63c554096997e1f56289c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene using Guid(f7bf1a568c63c554096997e1f56289c3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b6ef9fee1ee6553a6f0dd519f0238307') in 0.0082895 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Prefab_Bridge_1.prefab
+  artifactKey: Guid(d70a820633935104b8bf504e175fcdf8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Prefab_Bridge_1.prefab using Guid(d70a820633935104b8bf504e175fcdf8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '33cc3efde19c2840233a66c26433d293') in 0.0252527 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 269
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Materials/M_Beech_ground_roots_01_Blend_Top_Moss.mat
+  artifactKey: Guid(84cccb0e2099e4b41ac5e443ee143eab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Materials/M_Beech_ground_roots_01_Blend_Top_Moss.mat using Guid(84cccb0e2099e4b41ac5e443ee143eab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7c86bfde0bdb7d46c4bddc2eac2553d1') in 0.0658186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_06_sf_LOD2.asset
+  artifactKey: Guid(c3b572a1e80de6546b79ea29617ffb84) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_06_sf_LOD2.asset using Guid(c3b572a1e80de6546b79ea29617ffb84) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a753104fb5057b49df6b960665453a18') in 0.0181693 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Foliage Shaders/Advanced Grass Standard.shader
+  artifactKey: Guid(839bdc3011e43e34683d62152d2a10dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Foliage Shaders/Advanced Grass Standard.shader using Guid(839bdc3011e43e34683d62152d2a10dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '104fce556bd87675b62bef7c8287408e') in 0.0104443 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_plant_beech_forest_02_T.tga
+  artifactKey: Guid(a4a8a4493b77f864c9d9fa252d91ea4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_plant_beech_forest_02_T.tga using Guid(a4a8a4493b77f864c9d9fa252d91ea4b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b342a513526ce465fe046405345de44b') in 0.0131785 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_fern_beech_forest_01.mat
+  artifactKey: Guid(7391d8f21824fab43bc32eeb07ab955b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_fern_beech_forest_01.mat using Guid(7391d8f21824fab43bc32eeb07ab955b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a286544cd4a4d863a138cb633efe29f0') in 0.0204438 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/grass_beech_forest_01_2.fbx
+  artifactKey: Guid(ba54c1401f1ebd3409aa51649e84c4d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/grass_beech_forest_01_2.fbx using Guid(ba54c1401f1ebd3409aa51649e84c4d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '02cd65ab23b956c3cadf1f88f091f21b') in 0.013267 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_08_BC_A.png
+  artifactKey: Guid(f2bad4d243eea3d4abd955b36294834f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_08_BC_A.png using Guid(f2bad4d243eea3d4abd955b36294834f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '36191bc744e8a10456f01ce550364e6b') in 0.0145177 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_07.prefab
+  artifactKey: Guid(d9405941697067440a234fee00cdfe31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_07.prefab using Guid(d9405941697067440a234fee00cdfe31) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7fbc40167adbeedfbeacca2fa6ca50a3') in 0.0285346 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Overview Scene/ReflectionProbe-0.exr
+  artifactKey: Guid(94392cb8206e6964aba43485d713edbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Overview Scene/ReflectionProbe-0.exr using Guid(94392cb8206e6964aba43485d713edbe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '97e704bf627294303234334e20edf429') in 0.0199131 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_00_C_cross.asset
+  artifactKey: Guid(ed6132ab258d6c44f9ad056389e2eda1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_00_C_cross.asset using Guid(ed6132ab258d6c44f9ad056389e2eda1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cd7319b8060e7820c715a1afc67f0db0') in 0.016401 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_beech_forest_moss_02_N.png
+  artifactKey: Guid(509200aaba2cd644e87e28d9240fee3d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_beech_forest_moss_02_N.png using Guid(509200aaba2cd644e87e28d9240fee3d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '561f77c19957ffef91540cd7d922fb96') in 0.0145938 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/plant_beech_forest_02_1.fbx
+  artifactKey: Guid(08644d9068b29a84595a75945888db13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/plant_beech_forest_02_1.fbx using Guid(08644d9068b29a84595a75945888db13) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4dc8453eebdef4acd7ace3471affc2c5') in 0.0113661 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/beech_forest_stump_01_1.fbx
+  artifactKey: Guid(04838d019d445af4bba64d1b0f83c3d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/beech_forest_stump_01_1.fbx using Guid(04838d019d445af4bba64d1b0f83c3d2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ecb11822df1e8a501b4292445af585b8') in 0.0161851 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_beech_old_roots_02_Moss.prefab
+  artifactKey: Guid(6a42484cf7271d942ba6cd4088c3444a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_beech_old_roots_02_Moss.prefab using Guid(6a42484cf7271d942ba6cd4088c3444a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3f92f81e9d256ae1a91ec05f8387bb87') in 0.019808 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs/prefab_beech_forest_stones_01_1.prefab
+  artifactKey: Guid(244fe7240ba55ae4aab622581df24828) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs/prefab_beech_forest_stones_01_1.prefab using Guid(244fe7240ba55ae4aab622581df24828) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '36c9c62d33a031d12704a66719fda963') in 0.0138367 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_roots_01_N.png
+  artifactKey: Guid(823bdbd38b24b8e41824579480e16fda) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_roots_01_N.png using Guid(823bdbd38b24b8e41824579480e16fda) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f4fb0e7763b85c2e55d8cdc5ef45cdaf') in 0.0142728 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Background Plane Moss.mat
+  artifactKey: Guid(a8fc018d9760df1498a1d5db4d1c6e47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Background Plane Moss.mat using Guid(a8fc018d9760df1498a1d5db4d1c6e47) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6aab3b5851530c64d4e4e57d6d12d4a0') in 0.0402107 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_ivy_01_3.prefab
+  artifactKey: Guid(9aa12ef8ad6bfb7488363b5b11c308af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_ivy_01_3.prefab using Guid(9aa12ef8ad6bfb7488363b5b11c308af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '516c28922fec58ca89d94269e08a96b5') in 0.0136114 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_01.FBX
+  artifactKey: Guid(da7e7750376bf2649ae825bc9d2e5739) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_01.FBX using Guid(da7e7750376bf2649ae825bc9d2e5739) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '47d48dbf92ee7f47a8c1dc36618b5158') in 0.0229551 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_07_sf_LOD0.asset
+  artifactKey: Guid(751d4c0893d0b174790099477e7198ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_07_sf_LOD0.asset using Guid(751d4c0893d0b174790099477e7198ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2be81f5be631ddfcd69df95fb89d81b2') in 0.0117874 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Materials/M_beech_forest_stones_01_Blend_Leaves.mat
+  artifactKey: Guid(ee847c0b5bbf04444836916fe99bd563) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Materials/M_beech_forest_stones_01_Blend_Leaves.mat using Guid(ee847c0b5bbf04444836916fe99bd563) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '846e2a53d986a3033cd127a60bb6f69d') in 0.0584939 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_shaggy_soldier_beech_forest_01_T.tga
+  artifactKey: Guid(a8bca2decc22a3c48b9dd8b405beb86d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_shaggy_soldier_beech_forest_01_T.tga using Guid(a8bca2decc22a3c48b9dd8b405beb86d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '94646155fefa8acdffd4f4a3aeaa3b05') in 0.0185259 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-20.exr
+  artifactKey: Guid(7fd32d5f5e03d914ea20b43398e707b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-20.exr using Guid(7fd32d5f5e03d914ea20b43398e707b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a36791ebbc590953f605fa2bc068e3ef') in 0.0245669 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_08_sf_LOD2.asset
+  artifactKey: Guid(ac1b5e7b61e611f4d90d9cf39a324d7a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_08_sf_LOD2.asset using Guid(ac1b5e7b61e611f4d90d9cf39a324d7a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ad7b89a651b46b5352d1e7cdeb1036b4') in 0.0081731 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_05_BC_A.png
+  artifactKey: Guid(612db49e1260cea41ac6fbb1a7c9762b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_05_BC_A.png using Guid(612db49e1260cea41ac6fbb1a7c9762b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8e22eb101b8e9bd546a6a9d7ef04b98b') in 0.0131118 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_09_N.png
+  artifactKey: Guid(fccbd7902f5fbea4a83844db1b0b19b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_09_N.png using Guid(fccbd7902f5fbea4a83844db1b0b19b9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0b1c6df3af7bf7bf9dabc10c27ba2d04') in 0.0155524 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Textures/T_ground_beech_forest_road_single_01_BC_M.tga
+  artifactKey: Guid(a9c258e209898c04eb9dfefd1243fd69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Textures/T_ground_beech_forest_road_single_01_BC_M.tga using Guid(a9c258e209898c04eb9dfefd1243fd69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'fc39c7673a58b435d5c06945f86d6d54') in 0.0130925 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-25.exr
+  artifactKey: Guid(75089e0b9b0d42b4292860bdf40dc6f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-25.exr using Guid(75089e0b9b0d42b4292860bdf40dc6f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e0a8acae09604a70434abb6772647758') in 0.0203896 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves/prefab_beech_forest_stones_01_7_Leaves.prefab
+  artifactKey: Guid(17130dd17581b2849bad3419141fd149) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves/prefab_beech_forest_stones_01_7_Leaves.prefab using Guid(17130dd17581b2849bad3419141fd149) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9e372025b899b1fa8ab9a68208273bf2') in 0.0201576 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_duckweed_G_algae_SM_A.tga
+  artifactKey: Guid(c11838f0692dc4c4a8be386a74aa7f26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_duckweed_G_algae_SM_A.tga using Guid(c11838f0692dc4c4a8be386a74aa7f26) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6fe46925ccc8d7c11fb34ea2a9fba9e0') in 0.0172366 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_RAM_River_Height.png
+  artifactKey: Guid(9f1d5e83b0b47104684e6a5b22948a21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_RAM_River_Height.png using Guid(9f1d5e83b0b47104684e6a5b22948a21) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f3cf5a6fa46f944fcc14104d6d6ed1f1') in 0.0167963 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/wood_beam_02.FBX
+  artifactKey: Guid(9d21f04973ce0624bb235ffdcc7690da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/wood_beam_02.FBX using Guid(9d21f04973ce0624bb235ffdcc7690da) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '80bccf7cbe6b11167bfab55004c81b39') in 0.0159999 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_06.FBX
+  artifactKey: Guid(764eea74b24d6ad44ba2a0607480b983) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_06.FBX using Guid(764eea74b24d6ad44ba2a0607480b983) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6245c92167d3b3f6780aa4afb57c490d') in 0.0264772 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Overview Scene/LightingData.asset
+  artifactKey: Guid(45d68dd485745ba4aa6d8f468e30f112) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Overview Scene/LightingData.asset using Guid(45d68dd485745ba4aa6d8f468e30f112) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter)Lighting data asset ‘LightingData’ is incompatible with the current Unity version because the scene it was baked for was not serialized. Please use Generate Lighting to rebuild the lighting data, or assign the target scene to the Lighting Data Asset in the inspector.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.AssetDatabase:LoadMainAssetAtPath (string)
+UnityEditor.Search.AssetIndexer:IndexProperties (int&,string&,bool&)
+UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
+UnityEditor.Search.SearchIndexArtifactImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
+UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
+
+[C:\build\output\unity\unity\Editor\Src\GI\Enlighten\LightingDataAsset.cpp line 458]
+
+ -> (artifact id: 'c5c4eab16831d3ee514375160210a71c') in 0.0193835 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/main_bridge_02.FBX
+  artifactKey: Guid(489efa4d45f92054f90ddb8afa15ec7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/main_bridge_02.FBX using Guid(489efa4d45f92054f90ddb8afa15ec7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bd5f8eab1a1f879ce9f45620ea239bf6') in 0.0145888 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_sand_01_BC_SM.tga
+  artifactKey: Guid(b70df15f28cad114eae5ffd4dcdc481b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_sand_01_BC_SM.tga using Guid(b70df15f28cad114eae5ffd4dcdc481b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6eb002ab6e06751ccab5e9ef170812fd') in 0.0293611 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Object Shaders/Standard_Metalic_Snow CutOut.shader
+  artifactKey: Guid(f87741369955173458f5f486204c7287) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Object Shaders/Standard_Metalic_Snow CutOut.shader using Guid(f87741369955173458f5f486204c7287) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '68bee3dd1853b2832194dda2d76f802b') in 0.0110762 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_dead_log_01.prefab
+  artifactKey: Guid(a749d72a235896e4e92081fa83f83c40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_dead_log_01.prefab using Guid(a749d72a235896e4e92081fa83f83c40) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '184759ed81690b0e6b28f2e55a3dbf27') in 0.0189746 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_bark_03_MaskMap.tga
+  artifactKey: Guid(0f4c911f002f1e74ba25273f19ae5c2a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_bark_03_MaskMap.tga using Guid(0f4c911f002f1e74ba25273f19ae5c2a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '49c510c067c83c32eb6444c889d44025') in 0.0145078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_branch_01_1.prefab
+  artifactKey: Guid(c18aea47e150a5f418d3bc2bff658d28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_branch_01_1.prefab using Guid(c18aea47e150a5f418d3bc2bff658d28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'd9673775f17888e9e8916cf90cf2d54f') in 0.0165555 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Models/Textures
+  artifactKey: Guid(d12c5afdb7db9bd42a3d4a603f47bb0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Models/Textures using Guid(d12c5afdb7db9bd42a3d4a603f47bb0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bbc3b8f1d7e9c568dc47ba2bf5d4fe71') in 0.0065752 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Textures/T_beech_forest_stones_01_BC_SM.tga
+  artifactKey: Guid(7f7afb2ea25258e48b955e950d68498d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Textures/T_beech_forest_stones_01_BC_SM.tga using Guid(7f7afb2ea25258e48b955e950d68498d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f98a2b5ca6dc98695e1ea5f7b6a12ff4') in 0.0256708 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Foliage Shaders/Tree_Leaves_Specular.shader
+  artifactKey: Guid(a1c955eddea1e0f4e9c4673c479e80dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Foliage Shaders/Tree_Leaves_Specular.shader using Guid(a1c955eddea1e0f4e9c4673c479e80dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '53c071be599d63b86e324df79de7c5c4') in 0.0109232 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Terrain Layers
+  artifactKey: Guid(c2d0ac9137727a34eabe0ceade8bf28f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Terrain Layers using Guid(c2d0ac9137727a34eabe0ceade8bf28f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '00c5fd2fe3be0829677004e84cfafe2e') in 0.0074082 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_07_N.png
+  artifactKey: Guid(40faa368496056c4ba8cf0115284d117) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_07_N.png using Guid(40faa368496056c4ba8cf0115284d117) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '368ecd7c2351308c181cc46b85db6aa0') in 0.0133528 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_02_BC_A.png
+  artifactKey: Guid(acdc4b1379c8aea4683ee7c532184d44) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_02_BC_A.png using Guid(acdc4b1379c8aea4683ee7c532184d44) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '886b17311dd3bf684a892bb3aadbe0bb') in 0.0167546 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Textures/T_beech_forest_stones_01_DETAIL.tga
+  artifactKey: Guid(080baed15661a90488bf4ea1680f3a30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Textures/T_beech_forest_stones_01_DETAIL.tga using Guid(080baed15661a90488bf4ea1680f3a30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cee74deeae29586f215db62c8a8a9acd') in 0.0134363 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Materials/M_beech_Tree_03_Cross.mat
+  artifactKey: Guid(f77704685f3688c4cba255d6e6b36e82) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Materials/M_beech_Tree_03_Cross.mat using Guid(f77704685f3688c4cba255d6e6b36e82) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b8abe20cbbff388ae19c80ce7e031a39') in 0.0146208 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_rocks_01_AO.tga
+  artifactKey: Guid(dba4275fa9dd418459753c331e4ba8a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_rocks_01_AO.tga using Guid(dba4275fa9dd418459753c331e4ba8a5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '759149552ca7c4221602b260124c2f9a') in 0.0261886 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves
+  artifactKey: Guid(0c22aec1573b771428b34bf9ac72f7a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs Leaves using Guid(0c22aec1573b771428b34bf9ac72f7a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88ba6dec03d442eff5761b953b433a40') in 0.0065852 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_07_BC_A.png
+  artifactKey: Guid(128b893858c3ad2428afaec6c5dfa7d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_07_BC_A.png using Guid(128b893858c3ad2428afaec6c5dfa7d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '94d5f3cc1a0a5932176595ef7de20a55') in 0.0124372 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_stone_road_04_Moss.prefab
+  artifactKey: Guid(3d334cdd6b63c2d458fe5ae0d04ff9c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_stone_road_04_Moss.prefab using Guid(3d334cdd6b63c2d458fe5ae0d04ff9c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '21a9055960b2061b43b9b46f572127f1') in 0.0207617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_9.fbx
+  artifactKey: Guid(8008a18e065decc4dacd6aeffbb0c7c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_9.fbx using Guid(8008a18e065decc4dacd6aeffbb0c7c2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'cefea6bc70d195457c4898688c2e977c') in 0.01536 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_shaggy_soldier_01_3.prefab
+  artifactKey: Guid(d77e4274519dc164f8aaf4e64cfd1f97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_shaggy_soldier_01_3.prefab using Guid(d77e4274519dc164f8aaf4e64cfd1f97) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7bee3a1d2019c21ae08f6107cbe39c82') in 0.0195102 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/stone_road_04.FBX
+  artifactKey: Guid(018eaca96d95e9a46b5e439f85877596) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/stone_road_04.FBX using Guid(018eaca96d95e9a46b5e439f85877596) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db5e0b68293566e77ab5bed675903923') in 0.0126335 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/NatureManufacture Assets/Object Shaders/Standard_Specular_Snow CutOut.shader
+  artifactKey: Guid(4e9be09ec4e87704d936b6fb8eaa9ff7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Object Shaders/Standard_Specular_Snow CutOut.shader using Guid(4e9be09ec4e87704d936b6fb8eaa9ff7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b5344db5651d5723900848ddba0947c0') in 0.0122405 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures
+  artifactKey: Guid(ce751dd0304b11b488d25a7a65b7751b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures using Guid(ce751dd0304b11b488d25a7a65b7751b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a2919729b0b8e28ef1e7aba1db6f4a0e') in 0.0202061 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_stone_road_03_Moss.prefab
+  artifactKey: Guid(e04230ebc6319c441938fe622b26dccc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Moss Cover/prefab_stone_road_03_Moss.prefab using Guid(e04230ebc6319c441938fe622b26dccc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e8c2d2c606584cdbf0ad7ce114d230a0') in 0.0188971 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_branch_01_3.prefab
+  artifactKey: Guid(50a0b309b74f45e498d38c4a879588aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_branch_01_3.prefab using Guid(50a0b309b74f45e498d38c4a879588aa) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1e8609ce90d5335f969efec636dced94') in 0.018648 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs/prefab_beech_forest_stones_01_2.prefab
+  artifactKey: Guid(4de5798c58a725e45b59a64a9cbae3d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Prefabs/prefab_beech_forest_stones_01_2.prefab using Guid(4de5798c58a725e45b59a64a9cbae3d8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '86e8709a79084ec8e50dd8de00f6ec4e') in 0.0159777 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_grass_02_1.prefab
+  artifactKey: Guid(7a35ad4df6bb0404493e2f034e968eae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_grass_02_1.prefab using Guid(7a35ad4df6bb0404493e2f034e968eae) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f7b28c16f8008d7f0bdaf05a7eaa9c34') in 0.0154513 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_06_sf_LOD0.asset
+  artifactKey: Guid(39ebd93c30fe6654aa90b9708eccc251) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Prebaked Models/beech_tree_06_sf_LOD0.asset using Guid(39ebd93c30fe6654aa90b9708eccc251) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '00cd157f8a7a20b1fd8ce7bd6b95f775') in 0.0114489 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Prefabs/prefab_beech_plant_00.prefab
+  artifactKey: Guid(d97e5a32d0fecff49905a21d3c0d484d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Prefabs/prefab_beech_plant_00.prefab using Guid(d97e5a32d0fecff49905a21d3c0d484d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aac7d097a5d5357118fb46cc9d9b375d') in 0.0203601 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_grass_01_3.prefab
+  artifactKey: Guid(4876a3d6bbfcb224f88d47c87d37c542) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_grass_01_3.prefab using Guid(4876a3d6bbfcb224f88d47c87d37c542) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'e8f0bf7521435a885351ac71773e8a37') in 0.0205689 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_14.fbx
+  artifactKey: Guid(4f3e969432bf95242a4f07518d6c9c4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/beech_forest_stones_01_14.fbx using Guid(4f3e969432bf95242a4f07518d6c9c4e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8bc577bc68a6f8bf3d5e7eab29738953') in 0.0130126 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_06_M.png
+  artifactKey: Guid(9df0d2464b3be3d4184ef64cd721d47a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_06_M.png using Guid(9df0d2464b3be3d4184ef64cd721d47a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '91b995a473ce95b963ebe58dccd39dfd') in 0.0191666 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_plant_beech_forest_03.mat
+  artifactKey: Guid(290421b602cf34d41b9b975d1e752373) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_plant_beech_forest_03.mat using Guid(290421b602cf34d41b9b975d1e752373) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8c9c582019aed8d1949b8360e009d06b') in 0.014335 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Textures/T_ground_beech_forest_road_single_02_AO_H_SM.tga
+  artifactKey: Guid(fa85662e373b23e47929f1e09bb055d4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Roads/Textures/T_ground_beech_forest_road_single_02_AO_H_SM.tga using Guid(fa85662e373b23e47929f1e09bb055d4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6fc4a36158c5a75e13dbb2d1776aad82') in 0.0162323 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_roots_01_H.png
+  artifactKey: Guid(1d5ff29feab15214d84ef0e51a300eb4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_roots_01_H.png using Guid(1d5ff29feab15214d84ef0e51a300eb4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6ca729324bd0d154258c11ff9d60bae4') in 0.0135981 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Vegetation Studio Prefabs/VS_prefab_beech_tree_07.prefab
+  artifactKey: Guid(0363735c53f1f234d847615796f3cb92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Vegetation Studio Prefabs/VS_prefab_beech_tree_07.prefab using Guid(0363735c53f1f234d847615796f3cb92) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f22acba593bfde14afef92ae317b6a89') in 0.0236908 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_07.FBX
+  artifactKey: Guid(7609a6571b8ed55499aa110c02cd764d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_07.FBX using Guid(7609a6571b8ed55499aa110c02cd764d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '87f46431e4e7b689ab75fbb919084b06') in 0.0212295 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_02_cross_s.asset
+  artifactKey: Guid(4c1962e2cb8634146922e3d14962c823) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_02_cross_s.asset using Guid(4c1962e2cb8634146922e3d14962c823) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '07897d213fd6b56f8f93d5e7e786360b') in 0.0079698 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_fern_beech_forest_01_MT_AO_SM.tga
+  artifactKey: Guid(02d6ddbf419327245b430554923b9085) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_fern_beech_forest_01_MT_AO_SM.tga using Guid(02d6ddbf419327245b430554923b9085) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '08e801c22c66a602bebdf1257ead56d6') in 0.014597 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Leaves Cover/prefab_beech_old_roots_02_Leaves.prefab
+  artifactKey: Guid(b928b0491d4506243a7bbc0056786d54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Leaves Cover/prefab_beech_old_roots_02_Leaves.prefab using Guid(b928b0491d4506243a7bbc0056786d54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7f4058934d295b9b8f5977a491893735') in 0.0186599 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/board_14.FBX
+  artifactKey: Guid(834f3fcb1f9e5d5479284864362631ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/board_14.FBX using Guid(834f3fcb1f9e5d5479284864362631ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7135392af8afc482127166af83699b2f') in 0.0150733 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Models/Textures/T_beech_forest_moss_01_H.png
+  artifactKey: Guid(78ef331a9c842f14a8779d1d6b0f47dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Details/Models/Textures/T_beech_forest_moss_01_H.png using Guid(78ef331a9c842f14a8779d1d6b0f47dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6139d75af03b4b602af713ec0d273100') in 0.0218065 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_02.FBX
+  artifactKey: Guid(8fb09a02eea01134184ab701e75f51dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_tree_02.FBX using Guid(8fb09a02eea01134184ab701e75f51dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5631e7ad0c88387a894b46875ddec69a') in 0.0233742 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_B_N.png
+  artifactKey: Guid(2b1f8a143013f1f4c8b5f28a4312106b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Textures/T_beech_tree_00_B_N.png using Guid(2b1f8a143013f1f4c8b5f28a4312106b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2822e536b1c09875e4de74944adbce93') in 0.0148662 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/Textures/T_beech_forest_particles_leaves_01_BC_M.tga
+  artifactKey: Guid(004345496046a194cb357e8cbc1530de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Particles/Models/Textures/T_beech_forest_particles_leaves_01_BC_M.tga using Guid(004345496046a194cb357e8cbc1530de) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '611bdb0d626035d9ddab232cc9a33a8d') in 0.0139543 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Prefabs/prefab_Beech_mushroom_04C.prefab
+  artifactKey: Guid(e544174fe592e5d459b8932aed2d72f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Mushrooms/Prefabs/prefab_Beech_mushroom_04C.prefab using Guid(e544174fe592e5d459b8932aed2d72f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6755010c4ac529a08636ee7d1b93da45') in 0.015078 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Terrain Forest Demo Standard Source 1.asset
+  artifactKey: Guid(3506b77f69dca53459d4688c6c922fbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Terrain Forest Demo Standard Source 1.asset using Guid(3506b77f69dca53459d4688c6c922fbd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b4ea1ce7cac78e59ff78eea5ee33a30a') in 0.1537735 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 539
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Materials/R.A.M 2019 Trial River.mat
+  artifactKey: Guid(765de9c523674bc45b16bd724e68a89d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Materials/R.A.M 2019 Trial River.mat using Guid(765de9c523674bc45b16bd724e68a89d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '04f1f0b9c677dcbc8566b2d5de1b8f1b') in 0.0315751 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_01.prefab
+  artifactKey: Guid(9f1bc5110348aa04f80a383cd65863df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_01.prefab using Guid(9f1bc5110348aa04f80a383cd65863df) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2a40622939f4725087e2af941ec5f284') in 0.0305079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/stone_road_02.FBX
+  artifactKey: Guid(22472192a71a9bc4eb99022b8f4272e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/stone_road_02.FBX using Guid(22472192a71a9bc4eb99022b8f4272e4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2fbf55df220fda8ebb1232941f552fdd') in 0.0165031 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_scarp_02.prefab
+  artifactKey: Guid(2c07b439dce236d408506418977f0027) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_beech_forest_scarp_02.prefab using Guid(2c07b439dce236d408506418977f0027) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b9575d071107b2c2dc751d25b2f692e8') in 0.0149452 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 21
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_ivy_beech_forest_01_N.png
+  artifactKey: Guid(15a204f1ae1d927429b7b43d4f2936a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_ivy_beech_forest_01_N.png using Guid(15a204f1ae1d927429b7b43d4f2936a0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dc7c0528f4ed9f2b2783e71701a7a52a') in 0.0138959 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Materials/M_beech_Tree_07_Cross.mat
+  artifactKey: Guid(139ef006a9d72784da137b01962731b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/Materials/M_beech_Tree_07_Cross.mat using Guid(139ef006a9d72784da137b01962731b3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '82fdfefb2bea0138dd890543e423756a') in 0.0177153 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 4
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/lily-of-the-valley_beech_forest_01_1.fbx
+  artifactKey: Guid(d36e8bdee65b3f54aa066e8ecfa669bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/lily-of-the-valley_beech_forest_01_1.fbx using Guid(d36e8bdee65b3f54aa066e8ecfa669bc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b73b5b18fab08a54867c100c16048d3c') in 0.0155116 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/Lightmap-1_comp_light.exr
+  artifactKey: Guid(c59f3e14524c66143929ddeff806c134) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/Lightmap-1_comp_light.exr using Guid(c59f3e14524c66143929ddeff806c134) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '22a66131817c911759b97f8bffb46309') in 0.0172791 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-9.exr
+  artifactKey: Guid(6b199710064844045a0d00ec0a6ce001) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-9.exr using Guid(6b199710064844045a0d00ec0a6ce001) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '7ab7a82387243dbd29affb3fbc9454e3') in 0.0128436 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Foliage Shaders/NM_Bark.shader
+  artifactKey: Guid(8a95675767cdff4429e1abe2778a1f30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Foliage Shaders/NM_Bark.shader using Guid(8a95675767cdff4429e1abe2778a1f30) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'b35e09528bf467892dfbc9bb3e747737') in 0.0101618 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Foliage Shaders/NM_Foliage.shader
+  artifactKey: Guid(adce0b63bca75a84e9f786201b7d7b0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Foliage Shaders/NM_Foliage.shader using Guid(adce0b63bca75a84e9f786201b7d7b0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'dd1bd63925ee8fb13ed47c0a53143374') in 0.0094022 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Skybox_Forest.mat
+  artifactKey: Guid(c966984fedaa1b847b7e5e47362ba2f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Skybox_Forest.mat using Guid(c966984fedaa1b847b7e5e47362ba2f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '48aec0702ee2fb4d87d58b917fb39e6c') in 0.0141763 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-17.exr
+  artifactKey: Guid(3ba44201f060a4d47b7f139b8d92fec9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-17.exr using Guid(3ba44201f060a4d47b7f139b8d92fec9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '72f99e06f8c7ef1d159984d1bc112625') in 0.0105812 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Object Shaders/NM_Layered_Triplanar_Top_Cover.shader
+  artifactKey: Guid(ada427aeeba403b4b86f3bb16278c38b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Object Shaders/NM_Layered_Triplanar_Top_Cover.shader using Guid(ada427aeeba403b4b86f3bb16278c38b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'a804862524fac86842a5bee2db7019e4') in 0.0107997 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Post Process URP.asset
+  artifactKey: Guid(de8d3f1fd18ca2246bf2d0ba96a8dc3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Post Process URP.asset using Guid(de8d3f1fd18ca2246bf2d0ba96a8dc3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '0dd86db67f53707ed6264e2223a76272') in 0.0151284 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Foliage Shaders/NM_Bark_Snow.shader
+  artifactKey: Guid(e4bca19d0b143fe45aa8e74601f4feaf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Foliage Shaders/NM_Bark_Snow.shader using Guid(e4bca19d0b143fe45aa8e74601f4feaf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f2f976efbe4b8253cdca0bebac8b878a') in 0.01072 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_stone_road_06.prefab
+  artifactKey: Guid(0a9a26a371743384b928d6ce9fcd20bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs/prefab_stone_road_06.prefab using Guid(0a9a26a371743384b928d6ce9fcd20bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2c192d98168587f6e8fe88aa9a834ed2') in 0.0138807 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-30.exr
+  artifactKey: Guid(61e2c370d7c17ca458182769c20443c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Forest Demo Scene/ReflectionProbe-30.exr using Guid(61e2c370d7c17ca458182769c20443c6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '5011b50046c76828c136857896d03529') in 0.0167435 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_plant_beech_forest_01.mat
+  artifactKey: Guid(bedf2fecbce36d64a8a3959af1d8ba2d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Materials/M_plant_beech_forest_01.mat using Guid(bedf2fecbce36d64a8a3959af1d8ba2d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '55b876a70708e835e0f9eb20a836617d') in 0.0162336 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Overview Scene/Lightmap-0_comp_shadowmask.png
+  artifactKey: Guid(69dcea112856eca46ad1cc216ad7b376) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Demo Scenes/Overview Scene/Lightmap-0_comp_shadowmask.png using Guid(69dcea112856eca46ad1cc216ad7b376) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3b97233635505ec6d0da7b70a6c6db0d') in 0.0214977 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_beech_dead_logs_01_MASKA.png
+  artifactKey: Guid(0b6fb1acb10e98d4c84d1173542180e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_beech_dead_logs_01_MASKA.png using Guid(0b6fb1acb10e98d4c84d1173542180e2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '3346b6a8ac729d1273d4b8d1f788c38e') in 0.0169779 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_beech_forest_stumps_01_N.png
+  artifactKey: Guid(39f3a9e544d22644d926bffd09c8bb27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Models/Textures/T_beech_forest_stumps_01_N.png using Guid(39f3a9e544d22644d926bffd09c8bb27) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '9dea492cfef1926428ddb249c8164aa1') in 0.0264898 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_plant_01.FBX
+  artifactKey: Guid(d8a17242847f4e54b8ed05595b281638) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Models/beech_plant_01.FBX using Guid(d8a17242847f4e54b8ed05595b281638) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '04ea47ef88c40cafc925911fd75d9585') in 0.0151264 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_plant_01_4.prefab
+  artifactKey: Guid(3b5752e86c0fe18418eb47825a585c69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Prefabs/prefab_plant_01_4.prefab using Guid(3b5752e86c0fe18418eb47825a585c69) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '13475e15dff2d55c6d658d5f0d38693c') in 0.0134603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_11.prefab
+  artifactKey: Guid(658d40ba3b4a0ed4c8e4bed8d7fae11d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Small Architecture/Bridge/Prefabs/Construction Set/Prefab_board_11.prefab using Guid(658d40ba3b4a0ed4c8e4bed8d7fae11d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ac856ea3199f40e442782abc9f4eeada') in 0.0460546 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_RAM_Trial_particle_09.png
+  artifactKey: Guid(c6c5a7a68df764844b7e2149e346601b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/R.A.M Non Tesseled trial/Textures/T_RAM_Trial_particle_09.png using Guid(c6c5a7a68df764844b7e2149e346601b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f0f3e2934a41f431ef0c7c6fabc3b7e8') in 0.0110706 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Leaves Cover/prefab_stone_road_04_Leaves.prefab
+  artifactKey: Guid(d7e642d236e82fe49abc083109453b84) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Stumps Roots and Branches/Prefabs Leaves Cover/prefab_stone_road_04_Leaves.prefab using Guid(d7e642d236e82fe49abc083109453b84) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8f6e9f84eb6d5525e183b342b46d935e') in 0.0192825 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 16
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000013 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_soil_01_H.png
+  artifactKey: Guid(4acc57e0ddf38d84e807ad46eeb60ffb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Ground/Textures/T_ground_beech_forest_soil_01_H.png using Guid(4acc57e0ddf38d84e807ad46eeb60ffb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '92e84bb63f6ffdc09019cdda86bbaf74') in 0.0119574 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Textures/T_beech_forest_stones_01_MT_AO_SM.tga
+  artifactKey: Guid(05d77d354d96fa5408fbdc3f63850fd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Rocks/Models/Textures/T_beech_forest_stones_01_MT_AO_SM.tga using Guid(05d77d354d96fa5408fbdc3f63850fd9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '4dbfc56e4941d84d8f602191c2853b6b') in 0.0216795 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_plant_beech_forest_01_BC_M.tga
+  artifactKey: Guid(baca900bcdf4d5e4eb2a9cbd7dd7a11c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Foliage and Grass/Models/Textures/T_plant_beech_forest_01_BC_M.tga using Guid(baca900bcdf4d5e4eb2a9cbd7dd7a11c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '41f560154233fb402b6cd96495721c4f') in 0.0135058 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Vegetation Studio Prefabs/VS_prefab_beech_plant_03.prefab
+  artifactKey: Guid(a0cd188071ec6ed4d9a8e895095809a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/NatureManufacture Assets/Forest Environment Dynamic Nature/Beech Trees/Vegetation Studio Prefabs/VS_prefab_beech_plant_03.prefab using Guid(a0cd188071ec6ed4d9a8e895095809a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'f5c661631e5cc5fd02d1ebf18ac2a31a') in 0.0200079 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 15
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
